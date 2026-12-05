@@ -42,7 +42,7 @@ int32_t main()
 {
     fast
 
-        int n, e, a, b;
+    int n, e, a, b;
     cin >> n >> e;
     while (e--)
     {
