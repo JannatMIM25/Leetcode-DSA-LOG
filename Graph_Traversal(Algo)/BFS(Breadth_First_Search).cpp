@@ -17,8 +17,7 @@ using namespace std;
     cout << it << " "
 #define all(x) x.begin(), x.end()
 bool vis[100001];
-vector<vector<int>>
-    adj_list;
+vector<vector<int>>adj_list;
 
 void BFS(int src)
 {
@@ -43,8 +42,7 @@ int32_t main()
 {
     fast
 
-        int n,
-        e, a, b;
+        int n, e, a, b;
     cin >> n >> e;
     while (e--)
     {
