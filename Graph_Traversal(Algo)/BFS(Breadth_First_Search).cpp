@@ -27,6 +27,7 @@ void BFS(int src)
     while (!q.empty())
     {
         int x = q.front();
+        cout<<x<<"-"<<">"
         q.pop();
         for (auto c : adj_list[x])
         {
@@ -42,7 +43,7 @@ int32_t main()
 {
     fast
 
-    int n, e, a, b;
+    int n, e, a, b,source;
     cin >> n >> e;
     while (e--)
     {
@@ -50,6 +51,8 @@ int32_t main()
         adj_list[a].push_back(b);
         adj_list[b].push_back(a);
     }
+    cin>>source;
+    BFS(source);
 
     return 0;
 }
