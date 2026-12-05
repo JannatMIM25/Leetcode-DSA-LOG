@@ -20,6 +20,7 @@ int32_t main() {
     while(edge--){
         cin>>src>>dest>>w;
         vec.push_back({src,dest,w});
+        vec.push_back({dest,src,w});//For undirected graph
 
     }
     return 0;
